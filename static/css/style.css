@@ -150,9 +150,6 @@ footer { padding-top: 48px; padding-bottom: 48px; color: var(--muted); font-size
 .kicker { margin: 0 0 6px; font-size: clamp(1.05rem, .9rem + .7vw, 1.35rem); font-weight: 700; }
 .btn svg.icon-github { width: 20px; height: 20px; }
 .btn svg.icon-data, .btn svg.icon-weights { stroke: #f59e0b; }
-.btn-soon { background: var(--bg-soft); color: var(--text); border: 1.5px dashed var(--muted); cursor: default; }
-.btn-soon:hover { background: var(--bg-soft); }
-.btn-soon small { font-size: 0.78em; font-weight: 400; color: var(--muted); }
 
 /* FoVE: teaser */
 .t-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 2.4fr); align-items: center; gap: 14px; }
